@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3Eco - Yangon Air Quality Map</title>
+    <link rel="stylesheet" href="eco-map.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo-area">
+        <img src="image.png" alt="Logo">
+        <div class="logo-text">3<span>Eco</span></div>
+    </div>
+    <div class="nav-links">
+        <a href="homepage.html">Home</a>
+        <a href="CallOfAction.html">Call for Action</a>
+        <a href="eco-map.html">Eco map</a>
+        <a href="mmta.html">About us</a>
+        <div class="dropdown">
+            <button class="dropbtn">Air Quality</button>
+            <div class="dropdown-content">
+                <a href="slide_4_air.html">Understanding Air quality</a>
+                <a href="slide_5_factors.html">Factors that influence air quality</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="main-content">
+    <div class="map-container">
+        <h1>Yangon Air Quality Map</h1>
+        <p>Hover over any district – irregular shapes with clear spacing</p>
+
+        <!-- SVG MAP -->
+        <div class="svg-map-wrapper">
+            <svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" class="map-svg">
+                <rect width="800" height="600" fill="#eef3ee" rx="20" />
+
+                <polygon class="district green" points="250,180 340,170 370,230 310,260 230,240 210,210" fill="#2e7d32" fill-opacity="0.9" stroke="#eef3ee" stroke-width="6">
+                    <title>Kamayut | AQI 53 | Good · safe for all</title>
+                </polygon>
+
+                <polygon class="district yellow" points="400,150 510,140 530,200 470,230 390,210 370,170" fill="#f9a825" fill-opacity="0.9" stroke="#eef3ee" stroke-width="6">
+                    <title>Thingangyun | AQI 98 | Moderate · fine for most</title>
+                </polygon>
+
+                <polygon class="district green" points="100,320 190,300 210,370 150,400 90,370 70,340" fill="#2e7d32" fill-opacity="0.9" stroke="#eef3ee" stroke-width="6">
+                    <title>Insein | AQI 45 | Good · clean air</title>
+                </polygon>
+
+                <text x="280" y="220" class="district-label">Kamayut</text>
+                <text x="440" y="185" class="district-label">Thingangyun</text>
+                <text x="130" y="360" class="district-label">Insein</text>
+            </svg>
+        </div>
+
+        <!-- SIMPLE CARDS BELOW MAP -->
+        <div class="district-descriptions">
+            <div class="district-card kamayut">
+                <h3>Kamayut</h3>
+                <p>AQI 53 · Green</p>
+                <p>Clean air, few factories. Mostly safe.</p>
+            </div>
+            <div class="district-card thingangyun">
+                <h3>Thingangyun</h3>
+                <p>AQI 98 · Yellow</p>
+                <p>Moderate. Traffic pollution. Sensitive groups be careful.</p>
+            </div>
+            <div class="district-card insein">
+                <h3>Insein</h3>
+                <p>AQI 45 · Green</p>
+                <p>Good air but avoid trash dump areas.</p>
+            </div>
+        </div>
+
+        <div class="legend">
+            <div class="legend-item"><div class="legend-color green-bg"></div> Green (0-50): Safe</div>
+            <div class="legend-item"><div class="legend-color yellow-bg"></div> Yellow (51-100): Moderate</div>
+            <div class="legend-item"><div class="legend-color orange-bg"></div> Orange (101-150): Unhealthy for sensitive</div>
+            <div class="legend-item"><div class="legend-color red-bg"></div> Red (151+): Unhealthy for all</div>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    <div class="footer-col">
+        <h4>3Eco</h4>
+        <p>Yangon Air Quality Map</p>
+        <p>Helping tourists breathe safely</p>
+    </div>
+    <div class="footer-col">
+        <h4>Menu</h4>
+        <a href="homepage.html">Home</a>
+        <a href="eco_map.html">Eco map</a>
+        <a href="CallOfAction.html">Call for Action</a>
+        <a href="slide_4_air.html">Understanding Air quality</a>
+        <a href="slide_5_factors.html">Factors that influence air quality</a>
+        <a href="mmta.html">About us</a>
+        <a href="#">How we made our website</a>
+        <a href="#">Promote our website</a>
+    </div>
+    <div class="footer-col">
+        <h4>Contact Us</h4>
+        <p>Email: school.email@example.com</p>
+        <p>Year 7 ICT Group</p>
+        <p>© 2026 3Eco</p>
+    </div>
+</div>
+
+</body>
+</html>
